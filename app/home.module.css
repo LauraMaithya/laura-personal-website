@@ -1,0 +1,304 @@
+﻿.hero {
+  position: relative;
+}
+
+.composition {
+  position: relative;
+  container-type: inline-size;
+  height: calc(100svh - 96px);
+  min-height: 480px;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.heading {
+  font-family: var(--type-display), sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+
+.between,
+.logic {
+  position: absolute;
+  z-index: 1;
+  font-size: clamp(4rem, 13cqw, 13rem);
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform: scaleY(1.15);
+}
+
+.between {
+  top: 3%;
+  left: 4%;
+  transform-origin: top left;
+}
+
+.logic {
+  top: 34%;
+  right: 0;
+  transform-origin: top right;
+}
+
+.wonder {
+  position: absolute;
+  right: 1%;
+  bottom: 11%;
+  z-index: 4;
+  font-family: var(--type-script), cursive;
+  font-size: clamp(5rem, 18cqw, 19rem);
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: -0.035em;
+  color: var(--watermelon);
+  transform: rotate(-7deg);
+}
+
+.pinkShape {
+  position: absolute;
+  z-index: 0;
+  left: 3%;
+  bottom: 9%;
+  width: 22%;
+  height: 44%;
+  background: var(--watermelon);
+  clip-path: polygon(5% 20%, 100% 0, 96% 80%, 0 100%);
+}
+
+.portrait {
+  position: absolute;
+  z-index: 2;
+  left: 48%;
+  bottom: 0;
+  width: 67%;
+  height: 100%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.portraitImage {
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.note {
+  position: absolute;
+  z-index: 5;
+  left: 6%;
+  bottom: 13%;
+  width: 20%;
+  padding: clamp(1rem, 2cqw, 2rem);
+  background: var(--sand);
+  transform: rotate(-3deg);
+  box-shadow: 4px 8px 20px rgb(71 67 41 / 12%);
+}
+
+.note p {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: clamp(0.9rem, 1.7cqw, 1.5rem);
+  line-height: 1.45;
+}
+
+.noteLine {
+  display: block;
+  height: 1px;
+  width: 32px;
+  background: var(--mocha);
+  margin-top: 1rem;
+}
+
+.intro {
+  position: absolute;
+  z-index: 3;
+  top: 4%;
+  right: 4%;
+  width: 18%;
+}
+
+.accent {
+  display: block;
+  color: var(--watermelon);
+  font-size: 1.7rem;
+  line-height: 1;
+  margin-bottom: 0.6rem;
+}
+
+.intro p {
+  font-family: var(--type-body), sans-serif;
+  font-size: clamp(0.7rem, 1.1cqw, 1rem);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.caption {
+  position: absolute;
+  z-index: 3;
+  width: 31%;
+  right: 0;
+  bottom: 3%;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--mocha);
+  font-family: Georgia, serif;
+  font-size: clamp(0.7rem, 1.2cqw, 1.15rem);
+  font-style: italic;
+  line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+  .composition {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .heading {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .between,
+  .logic {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    transform: none;
+    font-size: clamp(3.5rem, 15vw, 7rem);
+  }
+
+  .logic {
+    align-self: flex-end;
+  }
+
+  .wonder {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    align-self: flex-end;
+    font-size: clamp(4.5rem, 20vw, 9rem);
+    margin-top: 0.5rem;
+  }
+
+  .portrait {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    height: clamp(300px, 85vw, 520px);
+    width: 100%;
+    margin-top: -2rem;
+  }
+
+  .pinkShape {
+    left: 0;
+    top: 35%;
+    bottom: auto;
+    width: 60%;
+    height: 30%;
+  }
+
+  .note {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 85%;
+    margin-top: -2rem;
+    margin-inline: auto;
+    padding: 1.5rem;
+  }
+
+  .note p {
+    font-size: 1.1rem;
+  }
+
+  .intro {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  .intro p {
+    font-size: 0.85rem;
+  }
+
+  .caption {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+
+/* Desktop editorial composition */
+
+@media (min-width: 901px) {
+  .portrait {
+    position: absolute;
+    z-index: 2;
+    left: 52%;
+    bottom: 0;
+    width: 35%;
+    height: 96%;
+    transform: translateX(-50%);
+  }
+
+  .portraitImage {
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .between,
+  .logic {
+    font-size: clamp(4rem, 12cqw, 12rem);
+    z-index: 3;
+  }
+
+  .wonder {
+    right: 2%;
+    font-size: clamp(5rem, 17cqw, 18rem);
+  }
+}
+
+/* Fit the homepage to the available desktop viewport */
+
+@media (min-width: 901px) and (min-height: 540px) {
+  :global(body):has(.hero) {
+    display: flex;
+    flex-direction: column;
+    height: 100svh;
+    min-height: 100svh;
+  }
+
+  :global(body):has(.hero) > :global(.site-header) {
+    flex-shrink: 0;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .composition {
+    flex: 1 1 0;
+    height: auto;
+    min-height: 0;
+    width: 100%;
+  }
+}
+
