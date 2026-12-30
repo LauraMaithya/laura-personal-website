@@ -1,0 +1,208 @@
+﻿.about {
+  padding-top: 0.35rem;
+  padding-bottom: 2rem;
+}
+
+.composition {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+  align-items: start;
+}
+
+.visual {
+  position: relative;
+  container-type: inline-size;
+  isolation: isolate;
+  min-height: clamp(32rem, 75svh, 48rem);
+}
+
+.heading {
+  position: absolute;
+  top: 5%;
+  left: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(2.6rem, 13.2cqw, 10rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.heading span {
+  white-space: nowrap;
+}
+
+.pinkShape {
+  position: absolute;
+  z-index: 0;
+  top: 3%;
+  right: 4%;
+  width: 43%;
+  height: 79%;
+  background: var(--watermelon);
+  clip-path: polygon(8% 10%, 100% 0, 87% 100%, 0 90%);
+}
+
+.portrait {
+  position: absolute;
+  z-index: 2;
+  right: 1%;
+  bottom: 0;
+  width: 46%;
+  height: 82%;
+  overflow: hidden;
+  border: 5px solid var(--sand);
+}
+
+.portraitImage {
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.signature {
+  position: absolute;
+  z-index: 4;
+  left: 5%;
+  bottom: 8%;
+  font-family: var(--type-script), cursive;
+  font-size: clamp(4rem, 20cqw, 13rem);
+  line-height: 0.9;
+  color: var(--watermelon);
+  transform: rotate(-9deg);
+}
+
+.details {
+  padding-block: 0.25rem 1rem;
+}
+
+.accent {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--watermelon);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.sectionLabel {
+  font-family: var(--type-body), sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1.2rem;
+}
+
+.lead {
+  font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.biography {
+  font-size: clamp(0.85rem, 1vw, 1rem);
+  line-height: 1.65;
+  margin-bottom: 0.85rem;
+}
+
+.background {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--mocha);
+}
+
+.facts {
+  display: grid;
+  gap: 1rem;
+}
+
+.fact {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 0.75rem;
+  padding-left: 1.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.fact::before {
+  content: "///";
+  position: absolute;
+  left: 0;
+  color: var(--watermelon);
+}
+
+.fact dt {
+  font-weight: 600;
+}
+
+.fact dd {
+  margin: 0;
+}
+
+.action {
+  display: inline-flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 0.8rem 1.2rem;
+  background: var(--mocha);
+  color: var(--sand);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.action:hover {
+  background: var(--watermelon);
+  color: var(--mocha);
+}
+
+@media (max-width: 900px) {
+  .composition {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .visual {
+    min-height: 0;
+    aspect-ratio: 1 / 1.05;
+  }
+
+  .heading {
+    font-size: clamp(2.2rem, 13.2cqw, 7rem);
+  }
+
+  .portrait {
+    width: 46%;
+    height: 77%;
+  }
+
+  .signature {
+    font-size: clamp(4rem, 22cqw, 10rem);
+  }
+
+  .details {
+    padding-block: 0;
+  }
+
+  .lead {
+    font-size: 1.3rem;
+  }
+
+  .biography {
+    font-size: 1rem;
+  }
+
+  .fact {
+    font-size: 0.9rem;
+  }
+}
+

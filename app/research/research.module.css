@@ -1,0 +1,296 @@
+﻿.research {
+  padding-top: 0.5rem;
+  padding-bottom: 2rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.85fr 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.titleBlock {
+  position: relative;
+  isolation: isolate;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(4rem, 11vw, 12rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.underline {
+  position: absolute;
+  bottom: 2%;
+  left: -2%;
+  width: 100%;
+  height: 5px;
+  background: var(--watermelon);
+  border-radius: 50%;
+  transform: rotate(-7deg);
+}
+
+.introduction {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--mocha);
+}
+
+.accent {
+  display: block;
+  color: var(--watermelon);
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 0.8rem;
+}
+
+.subtitle {
+  font-family: var(--type-body), sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.introduction p {
+  font-family: Georgia, serif;
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.collage {
+  position: relative;
+  min-height: 290px;
+  aspect-ratio: 1 / 1;
+  isolation: isolate;
+}
+
+.paperBackground {
+  position: absolute;
+  top: 12%;
+  left: 0;
+  width: 75%;
+  height: 75%;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 18px,
+    rgb(71 67 41 / 15%) 18px,
+    rgb(71 67 41 / 15%) 19px
+  );
+  border: 1px solid rgb(71 67 41 / 25%);
+  transform: rotate(-8deg);
+}
+
+.notebook {
+  position: absolute;
+  z-index: 2;
+  right: 5%;
+  top: 10%;
+  width: 75%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1rem, 2vw, 2rem);
+  background: var(--sand);
+  border: 1px solid rgb(71 67 41 / 12%);
+  box-shadow: 5px 10px 24px rgb(71 67 41 / 15%);
+  transform: rotate(7deg);
+}
+
+.tape {
+  position: absolute;
+  width: 35%;
+  height: 24px;
+  background: var(--watermelon);
+  top: -12px;
+  left: 30%;
+  transform: rotate(-4deg);
+}
+
+.notebookLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.notebook p {
+  font-family: Georgia, serif;
+  font-size: clamp(1.1rem, 1.8vw, 1.7rem);
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.notebookSignature {
+  color: var(--mocha);
+  font-family: var(--type-script), cursive;
+  font-size: 3rem;
+  line-height: 1;
+  margin-top: 1.5rem;
+}
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.note {
+  padding-right: 1.5rem;
+  border-right: 1px solid rgb(71 67 41 / 40%);
+}
+
+.note:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.noteAccent {
+  display: block;
+  color: var(--watermelon);
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+
+.note h2 {
+  font-family: var(--type-body), sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.details {
+  margin-top: 1.25rem;
+}
+
+.details summary {
+  width: fit-content;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--watermelon);
+}
+
+.details p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 1px solid var(--mocha);
+  margin-top: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.footer span {
+  font-family: var(--type-script), cursive;
+  font-size: clamp(2rem, 3vw, 3rem);
+  color: var(--watermelon);
+  transform: rotate(-4deg);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .heading {
+    font-size: clamp(4rem, 14vw, 8rem);
+  }
+
+  .collage {
+    grid-column: 1 / -1;
+    width: min(100%, 400px);
+    margin-inline: auto;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+  }
+
+  .note,
+  .note:last-child {
+    border-right: 0;
+    border-bottom: 1px solid rgb(71 67 41 / 40%);
+    padding-right: 0;
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .collage {
+    grid-column: auto;
+  }
+
+  .heading {
+    font-size: clamp(4rem, 20vw, 7rem);
+  }
+}
+
+/* Personal photograph — Polaroid composition */
+
+.notebook {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0.65rem;
+}
+
+.photo {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.photoImage {
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.tape {
+  z-index: 3;
+}
+
+.photoCaption {
+  display: block;
+  padding-top: 0.75rem;
+  text-align: center;
+  font-family: var(--type-script), cursive;
+  font-size: 2rem;
+  color: var(--mocha);
+  line-height: 1;
+}
+

@@ -1,0 +1,230 @@
+﻿.work {
+  padding-top: 0.5rem;
+  padding-bottom: 2rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.titleBlock {
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+}
+
+.heading {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(5rem, 9vw, 10rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.heading span:last-child {
+  padding-left: 0.35em;
+}
+
+.pinkShape {
+  position: absolute;
+  z-index: 1;
+  right: -5%;
+  bottom: 0;
+  width: 65%;
+  height: 38%;
+  background: var(--watermelon);
+  clip-path: polygon(10% 20%, 100% 0, 90% 85%, 0 100%);
+}
+
+.introduction {
+  width: 85%;
+  max-width: 430px;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--mocha);
+}
+
+.accent {
+  display: block;
+  color: var(--watermelon);
+  font-size: 2rem;
+  margin-bottom: 0.65rem;
+}
+
+.introduction p {
+  font-family: Georgia, serif;
+  font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+  line-height: 1.45;
+}
+
+.projectHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.projectLink {
+  border-bottom: 2px solid var(--watermelon);
+  padding-bottom: 0.2rem;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.card {
+  min-width: 0;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--mocha);
+}
+
+.visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  background: var(--mocha);
+  color: var(--sand);
+}
+
+.riskLevels {
+  display: grid;
+  gap: 0.5rem;
+  width: 72%;
+}
+
+.riskLevels span {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--sand);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.riskLevels span:last-child {
+  background: var(--watermelon);
+  color: var(--mocha);
+  border-color: var(--watermelon);
+}
+
+.analytics {
+  background: var(--watermelon);
+  color: var(--mocha);
+}
+
+.period {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.period strong {
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(2rem, 4vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.period span {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.pipeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.6rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.pipeline span:nth-child(even) {
+  color: var(--watermelon);
+}
+
+.cardContent {
+  padding-top: 0.75rem;
+}
+
+.cardAccent {
+  display: block;
+  color: var(--watermelon);
+  font-weight: 700;
+}
+
+.card h2 {
+  font-family: var(--type-display), sans-serif;
+  font-size: clamp(1.4rem, 2.2vw, 2.4rem);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.technologies {
+  margin-top: 1rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .heading {
+    font-size: clamp(3.5rem, 13vw, 7rem);
+  }
+
+  .introduction {
+    width: 100%;
+  }
+
+  .projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .visual {
+    aspect-ratio: 16 / 9;
+  }
+
+  .period strong {
+    font-size: 3.5rem;
+  }
+}

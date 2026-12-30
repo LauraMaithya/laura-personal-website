@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Unused local portrait originals
+/public/images/image3.jpeg
+/public/images/image3-cutout.png
